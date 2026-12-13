@@ -1,20 +1,30 @@
-# 蒂法 V28 · 自动选鞋版
+# GTA6 PC 版 MOD｜蒂法 Tifa Lockhart V28
 
-适用于 **VODKA 0.7.0** 和游戏 **1.0.2.1** 的非官方角色替换 MOD。只替换露西亚，支持主控和同伴两种状态。默认穿经典装，按一次 `PageUp` 就能切到 Shining Spirit。
+在 PC 上通过 **VODKA 0.7.0** 运行《GTA6》时，用《最终幻想 VII》的蒂法替换露西亚。无论你操控露西亚，还是她以同伴身份出现，都可以使用这套模型。适配游戏版本 **1.0.2.1**。
 
-**[下载 V28 完整安装包（169 MiB）](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v28/Tifa-V28-Auto-VODKA-0.7.0.zip)** · [发布页与校验文件](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/tag/v28)
+**[下载蒂法 V28 完整安装包（169 MiB）](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v28-pc/Tifa-V28-GTA6-PC-VODKA-0.7.0.zip)** · [GitHub Release](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/tag/v28-pc)
 
-请选择 `Tifa-V28-Auto-VODKA-0.7.0.zip`。GitHub 自动生成的 Source code 压缩包仅含仓库文档。MOD 对应的程序源码和构建说明在安装包内的 `Source.zip`。
+## 头发物理与角色材质
 
-## 换装和自动选鞋
+**长发随动作摆动**  
+经典造型的长发分成四段计算惯性。起跑时发梢向后扬，转身时顺着转向摆动，停步后逐渐回落。程序会根据背部和衣服表面的位置调整发束，减少长发穿进衣服的情况。
+
+**Shining Spirit 单独处理了发型**  
+盘发保持固定，脸颊两侧的发束可以分别摆动。抬起一侧肩膀时，只有碰到肩膀的那一侧发束会被推开。
+
+**两套独立材质**  
+经典系列和 Shining Spirit 各有一套 4K 颜色贴图、2K 法线贴图和 2K 高光贴图。颜色贴图保留服装纹理，法线和高光贴图分别控制表面的凹凸细节和反光表现。
+
+**骨骼与换装**  
+高精度模型绑定了 53 根骨骼，包含手指关节，让手部能跟随游戏动作弯曲。共 13 套服装，默认穿经典装，按一次 `PageUp` 就能切到 Shining Spirit。鞋型随露西亚的穿戴状态自动匹配。
+
+## 操作
 
 | 按键 | 功能 |
 | --- | --- |
-| `PageUp` / `PageDown` | 上一套 / 下一套，13 套循环切换 |
+| `PageUp` / `PageDown` | 循环切换上一套 / 下一套服装 |
 | `Delete` | 请求恢复原生露西亚 |
 | `Insert` | 重新应用蒂法 |
-
-鞋型跟随露西亚的穿戴状态自动切换，无需手动按键。普通鞋或只穿袜子时保留服装配鞋，识别到拖鞋或人字拖时换成拖鞋，持续确认没有鞋袜后才切成赤足。剧情只改变动作、未更新穿戴记录时，鞋型可能保持不变。
 
 ## 安装
 
@@ -25,17 +35,24 @@
 
 **存档与回退**　建议先备份进度。手动存档前按 `Delete`，确认露西亚原生头发和服装恢复后再另存新槽。自动存档可能记录临时发型。正常退出后可从原入口切回。大型归档使用 NTFS 硬链接，请勿修改或覆盖独立目录里的 `.rpf` 和 `.ttpf`。
 
-## 验证范围
+## 测试与已知限制
 
-已通过离线安装、文件校验、启动参数检查和 12 项模拟测试。实机任务、同伴表现、按键和存读档仍待验证。头发碰撞只覆盖部分身体区域，特殊姿势下可能穿模。
+已完成离线安装、文件校验、骨骼绑定和发束运动模拟测试。头发只对局部身体和衣物做碰撞处理，特殊姿势下仍可能穿模。剧情任务、同伴表现和存读档尚未完成实机验证。
 
-用 PowerShell 在下载目录运行 `Get-FileHash .\Tifa-V28-Auto-VODKA-0.7.0.zip -Algorithm SHA256`，结果应与发布页的 `.sha256` 文件一致。
+请下载 `Tifa-V28-GTA6-PC-VODKA-0.7.0.zip`。MOD 对应的程序源码和构建说明位于包内的 `Source.zip`。GitHub 自动生成的 Source code 压缩包仅含仓库文档。
+
+<details>
+<summary>下载校验</summary>
+
+[下载 SHA-256 校验文件](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v28-pc/Tifa-V28-GTA6-PC-VODKA-0.7.0.zip.sha256)，或用 PowerShell 运行 `Get-FileHash .\Tifa-V28-GTA6-PC-VODKA-0.7.0.zip -Algorithm SHA256` 对照下方结果。
 
 ```text
 86feec69ef539dc4ee25f827f765a066c104981c730afee2da5290c3d2eff5de
 ```
 
-包内说明文件已改名为 `readme.txt`。内部清单仍使用旧名 `先读我.txt`，两者内容校验值相同。
+包内 `readme.txt` 在内部清单里仍用旧名 `先读我.txt`，两者内容校验值相同。
+
+</details>
 
 ## 模型来源
 
