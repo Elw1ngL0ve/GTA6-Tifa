@@ -1,59 +1,41 @@
-# GTA6 Tifa | 蒂法经典战斗服 V31.3.1 · VODKA 0.7.5
+# GTA6 Tifa VODKA | 蒂法经典战斗服 V31.3.2
 
-在 GTA6 PC 版中，把露西亚替换为《最终幻想 VII》的蒂法。V31.3.1 采用**经典战斗服**，支持露西亚主控和同伴状态。适用于 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
+把 GTA6 PC 版的露西亚替换成蒂法。**从原来的 VODKA 启动，继续原来的进度。** 支持 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
 
-[**下载 GTA6 Tifa V31.3.1 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip.sha256)
+[**下载安装器**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.2-pc/GTA6-Tifa-Setup.exe)　·　[**已装 V31.3 / V31.3.1？下载修复补丁**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.2-pc/GTA6-Tifa-Fix.exe)　·　[一键卸载](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.2-pc/GTA6-Tifa-Uninstall.exe)
 
-[单独下载一键卸载工具 · 适用于 V31.3 / V31.3.1](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-Uninstall.exe)
+### 新安装
 
-### 给 AI 助手下载
+退出游戏和启动器，打开 `GTA6-Tifa-Setup.exe`，点「安装」，选平时能读到进度的 `vodka-launcher.exe`。装完照常启动。无需选择安装位置，不会再建一套游戏或另开空存档。
 
-[一键下载最新版完整包（ZIP）](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip)　·　[机器可读清单（JSON）](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa.json)　·　[最新 SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip.sha256)
+首次安装自动从本项目 V31.3.1 发布包获取约 98 MiB 的资源，只读取校验通过的组件，不运行旧安装器。如果已解压旧包，把新版 EXE 放到旧包的 `Files` 文件夹旁边即可离线安装。请勿运行旧的 `TifaSetup.exe`。
 
-自动化下载可先读取 JSON，使用其中的版本化直链 `url` 下载，校验 `size_bytes` 和 `sha256`。下载完成后无需自动运行安装器。
+### 已经装了旧独立版，打开却要重玩
 
-请下载上面的完整包。GitHub 自动生成的 Source code 压缩包只含仓库文档。
+原进度通常还在原启动器里。**先别删旧目录。** 把补丁放在旧独立版目录外，退出游戏和两个启动器，打开补丁点「安装」。
 
-## 一键卸载
+1. 先选平时能读取原进度的 `vodka-launcher.exe`。
+2. 再选旧的 `GTA6-Tifa-313\vodka-launcher.exe`。
 
-V31.3.1 增加卸载工具，角色模型和运行核心沿用 V31.3。已安装 V31.3 的玩家可以单独下载卸载工具，无需重装。
+补丁直接使用旧版资源。成功后移除旧独立入口和已核对的资源链接。以后用原启动器继续玩。旧独立版另玩的进度、缓存和设置留在同级 `GTA6-Tifa-313-保留-…` 文件夹，进度在其中的 `data` 目录，两边存档不会合并或覆盖。
 
-- 新安装的玩家请先退出游戏和独立版启动器，双击独立目录里的「卸载\一键卸载.exe」，核对路径并确认。
-- 已安装 V31.3 时，在安装目录外运行 GTA6-Tifa-Uninstall.exe，选择 GTA6-Tifa-313 文件夹。也可以在新版安装器中点「一键卸载」。
-- 工具只移除清单中核对通过的程序、模型及资源链接。存档、缓存、设置、额外文件与无法核对的文件保留在同级 GTA6-Tifa-313-保留-日期时间-编号 目录。重装不会自动导入旧存档。
+### 卸载
 
-## 推荐画面设置
+退出游戏和启动器，打开安装器点「卸载」，选择安装时使用的启动器。工具切回原核心，按清单移除蒂法文件，保留进度、缓存、玩家调整的设置和其他 MOD。单独下载的卸载工具也支持旧独立版。
 
-**建议搭配 DLSS 5 神经渲染使用。** 硬件和驱动支持时，在普通版启动器的「系统 → 获取运行库」中安装与显卡匹配的 DLSS 超分与 Neural Rendering 组件，完成校验后再安装本 MOD。神经渲染是可选实验功能，实际可用性以启动器检测为准。
+### 使用说明
 
-进入游戏后按 `F10`，打开画面设置。以 2560 × 1440 为例，DLSS 超分可选「超高画质」，开启 `Neural Rendering (DLSS 5)`，神经渲染分辨率先试 75%。如果跑动时发丝或手脚周围有重影，先关闭 `Frame generation`（插帧）再对比。神经渲染和插帧可以分开设置。
+- 需要已正常使用过的 [VODKA 0.7.5](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5)、SDL3 3.4.20、D3D12 Agility SDK 1.620.2、.NET Framework 4.8 和支持 x86-64-v3 的处理器。启用原生模组。游戏和核心目录需要可写。
+- 仅切换启动器配置中的 `paths.larpExe`。配套核心位于原核心旁的 `TifaMod`，适配文件和模型位于原游戏目录。原 EXE、归档、存档及缓存不会被安装器改写。游戏运行时仍会正常自动保存。首次运行可能补编部分着色器。
+- 露西亚加载后自动应用，支持主控和同伴。`Delete` 恢复原生外观，`Insert` 重新应用。手动存档前可先按 `Delete` 恢复原生外观，避免记入临时发型。蒂法运行时跳过冲突的 `protagonist-swap` 角色替换插件，文件原样保留。其他插件兼容性视插件版本而定。
+- **建议搭配 DLSS 5 神经渲染使用。** 硬件支持时按 `F10`，DLSS 超分可试「超高画质」。发丝边缘有重影时可先关闭插帧对比。
+- 本次更新针对安装和进度路径。已用测试存档、79 个占位归档及两个旧版安装器离线验证安装、迁移、卸载和启动参数。尚未进游戏实测。强光下发丝仍可能有碎点。
 
-## 经典战斗服版
+### 下载与源码
 
-- 4K 底色、2K 法线和高光贴图。发梢随转身和停步摆动，调整了耳后和肩背的细发。
-- 眼神、眨眼、眉颊和口型跟随露西亚的面部动作，效果取决于游戏提供的骨骼信号。
-- 露西亚加载后自动应用。按 `Delete` 请求恢复原生外观，按 `Insert` 重新应用蒂法。
+[含源码的安装包](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.2-pc/GTA6-Tifa-VODKA.zip)　·　[SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.2-pc/GTA6-Tifa-VODKA.zip.sha256)　·　[AI 下载最新版 ZIP](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip)　·　[AI 读取最新版 JSON](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa.json)
 
-## 安装
-
-1. 准备 Windows 10 或 11 x64、支持 x86-64-v3 的处理器、.NET Framework 4.8、WebView2、匹配的游戏文件及 [VODKA 0.7.5 Windows 便携版](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5)。普通版启动器需先校验 SDL3 3.4.20 和 D3D12 Agility SDK 1.620.2。安装包不含游戏本体、预生成的游戏镜像或原版启动器。
-2. 正常退出游戏和启动器，等着色器任务结束。把完整包解压到较短的本地路径，双击 `TifaSetup.exe`。保留 Files 目录，`Source.zip` 是配套源码，无需解压即可安装。
-3. 选择原版 vodka-launcher.exe、游戏目录中的 `game_scarlett_master.exe` 和安装位置。选择与游戏同盘的 NTFS 上级文件夹，放在原版游戏、启动器和解压目录之外。建议预留 3 GB 以上空间，存档与着色器缓存另计。
-4. 点击「仅检查」，通过后点击「开始安装」。之后从新建的 `GTA6-Tifa-313\vodka-launcher.exe` 启动。保留原路径和恢复模块。首次使用有独立的存档与缓存，按启动器提示准备着色器。
-
-**已有旧版请另装新目录。** 安装器不会迁移旧进度。新版默认 Series S、1920 × 1080、60 FPS 上限，超分与插帧默认关闭。可在独立启动器中自行调整。
-
-## 存档与回退
-
-建议先备份进度。手动存档前在自由行动时按 `Delete`，确认露西亚原生头发和服装恢复后再另存新槽。自动存档可能记录临时发型。正常退出后可从原入口切回。独立版的大型归档通过 NTFS 硬链接与原版共用，请勿修改或覆盖 .rpf 和 .ttpf 文件。
-
-## 验证范围与已知问题
-
-VODKA 0.7.5 配套版已通过 25 项模型接口测试，已用 79 个占位归档验证独立安装、旧目录保护、游戏启动和三种着色器准备模式的参数，尚未在游戏中实测。此前 0.7.3 环境下已实际加载 V31.3 模型。强光下发丝边缘仍可能有碎点，快速转身可能轻微穿模。长时间待机后进入过场的显示稳定性仍待验证。
-
-## 文件校验
-
-SHA-256　`c816bdb6e2c5eed45c63c2d64f65ee8cf04717e93def44839ed0fe690dc72ba8`
+自动化下载读取清单里的 `url`、`size_bytes` 和 `sha256`。修复补丁见 `patch`。ZIP 中的 `Source.zip` 含配套程序源码，GitHub 自动生成的 Source code 压缩包只含仓库文档。
 
 ## 署名与许可
 
