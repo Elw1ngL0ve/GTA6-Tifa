@@ -2,7 +2,7 @@
 
 在 GTA6 PC 版中，把露西亚替换为《最终幻想 VII》的蒂法。V31.3 采用**经典战斗服**，支持露西亚主控和同伴状态。适用于 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
 
-[**下载 GTA6 Tifa V31.3 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip.sha256)
+[**下载 GTA6 Tifa V31.3 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip.sha256)
 
 请下载上面的完整包。GitHub 自动生成的 Source code 压缩包只含仓库文档。
 
