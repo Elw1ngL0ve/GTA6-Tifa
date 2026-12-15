@@ -1,10 +1,26 @@
-# GTA6 Tifa | 蒂法经典战斗服 V31.3 · VODKA 0.7.5
+# GTA6 Tifa | 蒂法经典战斗服 V31.3.1 · VODKA 0.7.5
 
-在 GTA6 PC 版中，把露西亚替换为《最终幻想 VII》的蒂法。V31.3 采用**经典战斗服**，支持露西亚主控和同伴状态。适用于 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
+在 GTA6 PC 版中，把露西亚替换为《最终幻想 VII》的蒂法。V31.3.1 采用**经典战斗服**，支持露西亚主控和同伴状态。适用于 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
 
-[**下载 GTA6 Tifa V31.3 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip.sha256)
+[**下载 GTA6 Tifa V31.3.1 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip.sha256)
+
+[单独下载一键卸载工具 · 适用于 V31.3 / V31.3.1](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-Uninstall.exe)
+
+### 给 AI 助手下载
+
+[一键下载最新版完整包（ZIP）](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip)　·　[机器可读清单（JSON）](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa.json)　·　[最新 SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip.sha256)
+
+自动化下载可先读取 JSON，使用其中的版本化直链 `url` 下载，校验 `size_bytes` 和 `sha256`。下载完成后无需自动运行安装器。
 
 请下载上面的完整包。GitHub 自动生成的 Source code 压缩包只含仓库文档。
+
+## 一键卸载
+
+V31.3.1 增加卸载工具，角色模型和运行核心沿用 V31.3。已安装 V31.3 的玩家可以单独下载卸载工具，无需重装。
+
+- 新安装的玩家请先退出游戏和独立版启动器，双击独立目录里的「卸载\一键卸载.exe」，核对路径并确认。
+- 已安装 V31.3 时，在安装目录外运行 GTA6-Tifa-Uninstall.exe，选择 GTA6-Tifa-313 文件夹。也可以在新版安装器中点「一键卸载」。
+- 工具只移除清单中核对通过的程序、模型及资源链接。存档、缓存、设置、额外文件与无法核对的文件保留在同级 GTA6-Tifa-313-保留-日期时间-编号 目录。重装不会自动导入旧存档。
 
 ## 推荐画面设置
 
@@ -37,7 +53,7 @@ VODKA 0.7.5 配套版已通过 25 项模型接口测试，已用 79 个占位归
 
 ## 文件校验
 
-SHA-256　`643cc8b0f588eab86c91f4678a26a3d4206d196b6c160caf4e65feff8f09f54a`
+SHA-256　`c816bdb6e2c5eed45c63c2d64f65ee8cf04717e93def44839ed0fe690dc72ba8`
 
 ## 署名与许可
 
