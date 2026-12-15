@@ -1,63 +1,48 @@
-# GTA6 PC 版 MOD｜蒂法 Tifa Lockhart V28.5
+# GTA6 Tifa | 蒂法经典战斗服 V31.3 · VODKA 0.7.5
 
-在 PC 上通过 **VODKA 0.7.0** 运行《GTA6》时，用《最终幻想 VII》的蒂法替换露西亚。无论你操控露西亚，还是她以同伴身份出现，都可以使用这套模型。适配游戏版本 **1.0.2.1**。
+在 GTA6 PC 版中，把露西亚替换为《最终幻想 VII》的蒂法。V31.3 采用**经典战斗服**，支持露西亚主控和同伴状态。适用于 Windows x64、游戏 1.0.2.1 和 VODKA 0.7.5。
 
-[**下载 V28.5 完整包 · 185.6 MiB**](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v28.5-pc/Tifa-V28.5-GTA6-PC-VODKA-0.7.0.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v28.5-pc/Tifa-V28.5-GTA6-PC-VODKA-0.7.0.zip.sha256)
+[**下载 GTA6 Tifa V31.3 完整包 · 98.2 MiB**](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip)　·　[SHA-256 校验文件](https://github.com/Elw1ngL0ve/Tifa-V28-VODKA/releases/download/v31.3-pc/GTA6-Tifa-V31.3-Classic-VODKA-0.7.5.zip.sha256)
 
-**已装 V28 或 V28.1 的玩家**　请保留旧版，解压完整包后另选一个上级目录安装。新版要在本机重新生成角色模块对应的游戏适配文件，直接覆盖旧目录会导致校验失败。新旧入口各自保存进度和缓存，安装器不会迁移存档。
+请下载上面的完整包。GitHub 自动生成的 Source code 压缩包只含仓库文档。
 
-## V28.5 更新
+## 推荐画面设置
 
-**背面的长发更细了。** 第三人称视角下，能看到肩背两侧、后脑和红色发带下方新添的细丝。以经典装高清模型为例，背面的散丝从开发版 V28.3 的 77 缕增加到 183 缕。发梢逐渐收细，发根保留成束的厚度。
+**建议搭配 DLSS 5 神经渲染使用。** 硬件和驱动支持时，在普通版启动器的「系统 → 获取运行库」中安装与显卡匹配的 DLSS 超分与 Neural Rendering 组件，完成校验后再安装本 MOD。神经渲染是可选实验功能，实际可用性以启动器检测为准。
 
-**头发的光泽更柔和。** 压低了背部长发上从头顶贯穿到发带的亮纹，减弱细小凹凸，让外层发丝和内层长发的高光过渡更连贯。经典造型和 Shining Spirit 各用一组 4K 底色、2K 法线与 2K 高光贴图。
+进入游戏后按 `F10`，打开画面设置。以 2560 × 1440 为例，DLSS 超分可选「超高画质」，开启 `Neural Rendering (DLSS 5)`，神经渲染分辨率先试 75%。如果跑动时发丝或手脚周围有重影，先关闭 `Frame generation`（插帧）再对比。神经渲染和插帧可以分开设置。
 
-**转身和停步时，发束逐渐回落。** 长发按四段计算惯性，盘发两侧的鬓发分别摆动。新版限制了单帧位移，并减轻肩背碰撞对发梢的推力。快速转身或抬肩仍可能轻微穿模。
+## 经典战斗服版
 
-**表情跟随露西亚。** 新增嘴部开合、眼睑和视线驱动。读取不到嘴部动作时保持中性，缺少眼睑信号时自动眨眼。实际对话中的同步程度取决于游戏提供的骨骼数据。
-
-**移除每五秒一次的诊断。** 新版取消了定时遍历模型和材质的任务，保留角色与骨架检查，并继承 V28.1 的模型加载修复。
-
-## 服装与操作
-
-13 套服装，默认经典装。按一次 `PageUp` 可以从经典装切到 Shining Spirit。鞋型随当前穿戴状态匹配。
-
-| 按键 | 功能 |
-| --- | --- |
-| `PageUp` / `PageDown` | 上一套 / 下一套，首尾循环 |
-| `Delete` | 请求恢复原生露西亚 |
-| `Insert` | 重新应用蒂法 |
+- 4K 底色、2K 法线和高光贴图。发梢随转身和停步摆动，调整了耳后和肩背的细发。
+- 眼神、眨眼、眉颊和口型跟随露西亚的面部动作，效果取决于游戏提供的骨骼信号。
+- 露西亚加载后自动应用。按 `Delete` 请求恢复原生外观，按 `Insert` 重新应用蒂法。
 
 ## 安装
 
-1. 准备 Windows 10 / 11 x64、支持 x86-64-v3 的处理器、.NET Framework 4.8、WebView2、匹配的游戏文件和 [VODKA 0.7.0](https://github.com/skuza-oss/vodka/releases/tag/v0.7.0)。先在普通版启动器的运行库页校验 SDL3 3.4.20 和 D3D12 Agility SDK 1.620.2。
-2. 正常退出游戏和启动器，等着色器任务结束。完整解压下载的 ZIP，打开 `TifaSetup.exe`。
-3. 分别选择原版启动器、游戏目录和安装位置。安装位置要和游戏在同一块 NTFS 分区，放在游戏、启动器和解压目录之外。至少留出 2 GB 空间，缓存和存档另计。
-4. 点“仅检查”，通过后点“开始安装”。以后从新建的 `TifaV28\vodka-launcher.exe` 进入。首次使用需要单独准备着色器，进度和缓存独立保存。
+1. 准备 Windows 10 或 11 x64、支持 x86-64-v3 的处理器、.NET Framework 4.8、WebView2、匹配的游戏文件及 [VODKA 0.7.5 Windows 便携版](https://github.com/skuza-oss/vodka/releases/tag/v0.7.5)。普通版启动器需先校验 SDL3 3.4.20 和 D3D12 Agility SDK 1.620.2。安装包不含游戏本体、预生成的游戏镜像或原版启动器。
+2. 正常退出游戏和启动器，等着色器任务结束。把完整包解压到较短的本地路径，双击 `TifaSetup.exe`。保留 Files 目录，`Source.zip` 是配套源码，无需解压即可安装。
+3. 选择原版 vodka-launcher.exe、游戏目录中的 `game_scarlett_master.exe` 和安装位置。选择与游戏同盘的 NTFS 上级文件夹，放在原版游戏、启动器和解压目录之外。建议预留 3 GB 以上空间，存档与着色器缓存另计。
+4. 点击「仅检查」，通过后点击「开始安装」。之后从新建的 `GTA6-Tifa-313\vodka-launcher.exe` 启动。保留原路径和恢复模块。首次使用有独立的存档与缓存，按启动器提示准备着色器。
 
-**存档与回退**　建议先备份进度。手动存档前按 `Delete`，确认露西亚原生头发和服装恢复后再另存新槽。自动存档可能记录临时发型。正常退出后可从原入口切回。大型归档使用 NTFS 硬链接，请勿修改或覆盖独立目录里的 `.rpf` 和 `.ttpf`。
+**已有旧版请另装新目录。** 安装器不会迁移旧进度。新版默认 Series S、1920 × 1080、60 FPS 上限，超分与插帧默认关闭。可在独立启动器中自行调整。
 
-## 验证范围
+## 存档与回退
 
-已验证完整包解压、安装、自检和四种启动参数。试装用占位归档检查文件大小、硬链接和只读锁定。24 项缓冲区接口、12 项角色与换装、6 项头发运动测试通过。63 份模型完成 126 次模拟表情变形与复原。
+建议先备份进度。手动存档前在自由行动时按 `Delete`，确认露西亚原生头发和服装恢复后再另存新槽。自动存档可能记录临时发型。正常退出后可从原入口切回。独立版的大型归档通过 NTFS 硬链接与原版共用，请勿修改或覆盖 .rpf 和 .ttpf 文件。
 
-以上均为离线测试。游戏内的动态光泽、实际对话、帧时间和存读档仍待验证。
+## 验证范围与已知问题
+
+VODKA 0.7.5 配套版已通过 25 项模型接口测试，已用 79 个占位归档验证独立安装、旧目录保护、游戏启动和三种着色器准备模式的参数，尚未在游戏中实测。此前 0.7.3 环境下已实际加载 V31.3 模型。强光下发丝边缘仍可能有碎点，快速转身可能轻微穿模。长时间待机后进入过场的显示稳定性仍待验证。
 
 ## 文件校验
 
-```text
-6a6b16d042987011dd0fec85121a59a6911b41d4224ec0ee68c1a93b33928b4d  Tifa-V28.5-GTA6-PC-VODKA-0.7.0.zip
-```
+SHA-256　`643cc8b0f588eab86c91f4678a26a3d4206d196b6c160caf4e65feff8f09f54a`
 
-## 模型来源
+## 署名与许可
 
-- 经典装及衍生适配 · A$AP BERG 的 [FFVII REMAKE Tifa Rig v1](https://asapberg.gumroad.com/l/nddxbs)
-- Shining Spirit · Kanbara914 的 [FFVII Rebirth – Tifa (Shining Spirit) XPS](https://www.deviantart.com/kanbara914/art/FFVII-Rebirth---Tifa-%28Shining-Spirit%29_XPS-1152469557)
+经典战斗服模型基于 A$AP BERG 的 [FFVII REMAKE Tifa Rig v1](https://asapberg.gumroad.com/l/nddxbs)。Tifa Lockhart 与 FINAL FANTASY VII 相关角色及美术归 SQUARE ENIX 等权利人所有。本项目为非官方同人作品。素材再分发许可尚未确认，请勿据此推定已获授权。
 
-Tifa Lockhart 和 FINAL FANTASY VII 相关角色及美术归 SQUARE ENIX 等权利人所有。感谢两位模型作者。本项目为非官方同人作品，与原作者及游戏厂商无隶属关系。素材再分发许可尚未确认，请勿据此推定已获授权。
-
-## 程序与许可
-
-基于 [VODKA 0.7.0](https://github.com/skuza-oss/vodka/releases/tag/v0.7.0)、[VIper](https://gitlab.com/viper-mods-group/viper) 和 Protagonist Swap Mod 的露西亚服装恢复逻辑。安装器、启动适配器及本地程序改动按 GPL-3.0-or-later 提供，各上游组件沿用各自许可。详见完整包内 `来源与许可.txt`、`Licenses` 和 `Source.zip`。程序许可不涵盖模型和美术素材。
+基于 [VODKA](https://github.com/skuza-oss/vodka)、[VIper](https://gitlab.com/viper-mods-group/viper) 和 [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/alpha-2.2) 的露西亚服装恢复逻辑。安装器、启动适配器及本地程序改动按 GPL-3.0-or-later 提供。各上游组件保留各自许可，详见包内「来源与许可.txt」、Licenses 和 `Source.zip`。程序许可不涵盖模型及美术素材。
 
 **模型及美术素材禁止商用**
