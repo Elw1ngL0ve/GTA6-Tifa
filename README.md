@@ -1,38 +1,43 @@
-# GTA6 Tifa VODKA · 蒂法经典战斗服
+# GTA6 Tifa · 蒂法经典战斗服
 
-[**下载一键安装 / 更新工具 V31.7.1（Windows x64，约 20 MB）**](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-Setup.exe)
+蒂法替换露西亚，保留杰森和原有游戏进度。适用于 Windows x64、游戏 1.0.2.1。
 
-蒂法替换露西亚，保留杰森和原有游戏进度。适用于游戏 1.0.2.1。**这次更新的是安装器，角色和配套运行时沿用 V31.7。** 已安装 V31.7 的玩家也可以直接运行新工具修复安装。
+## 选一个下载器
 
-## 三步安装或更新
+| 平时从哪里启动游戏 | 点击下载对应的 EXE |
+| --- | --- |
+| VODKA 图形启动器 | [**VODKA 下载器**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) |
+| LarpCity 的 `series-s.cmd` 或 `series-x.cmd` | [**LarpCity 下载器（预览版）**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) |
 
-1. 先用平时的 VODKA 确认能读取存档、已允许原生模组，然后退出游戏和启动器。
-2. 双击 `GTA6-Tifa-Setup.exe`，点 **一键安装 / 更新**。工具会自动查找启动器、核心和已安装的蒂法。若有多套安装无法区分，按提示选择平时使用的启动器 EXE，即使改过文件名也可以。
-3. 仍从原启动器进入游戏。露西亚出场后会自动换装，按 `Delete` 恢复原外观，按 `Insert` 重新应用。
+**同一个游戏目录只装一个版本。** 换启动器前，请先用原来的下载器卸载蒂法。两个工具都在原目录安装，沿用原启动入口、存档和缓存，不创建游戏副本。
 
-首次安装缺少模型时，工具会从本仓库下载并校验约 98 MiB 的 [V31.3.1 资源包](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)。也可提前把这个 ZIP 放在安装器旁边，无需解压。已有 V31.3.2、V31.5 或 V31.7 可复用模型。迁移 V31.3 或 V31.3.1 独立版时，确认后移除旧入口，旧进度及缓存保留在同级 `GTA6-Tifa-313-保留-…` 文件夹。
+## 安装、修复和卸载
 
-## V31.7.1 的适配范围
+1. 先用平时的启动器进一次游戏，确认能读到存档，再退出游戏和启动器。首次试用前建议备份存档。
+2. 双击上表中对应的下载器，点 **一键安装 / 更新**。如有多套安装，按提示选择平时使用的启动器 EXE 或 CMD。
+3. 从原来的入口进入游戏。露西亚出场后会自动换装，按 `Delete` 恢复原外观，按 `Insert` 重新应用。
 
-- 分别识别启动器和原核心。已知构建按文件哈希匹配，其他构建检查 Windows x64 程序、版本字段、启动参数、配置及环境变量标记。无法识别或依赖不兼容时停止安装。
-- 沿用原存档、配置、缓存和启动入口。原核心保留在原处，蒂法使用配套的 0.7.6 运行时。原着色器不匹配时，会在 `TifaMod` 中放置配套副本。
-- 启动器更新后若切回原核心，重新点 **一键安装 / 更新** 即可恢复关联。工具还能修复缺失的桥接程序、蒂法 DLL、配套核心或适配镜像。检测到手动选择的其他核心或被修改的组件时会提示检查。
+首次安装缺少模型时，下载器会下载并校验约 98 MiB 的[模型资源包](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)。两个版本共用这份资源，也可提前把 ZIP 放在下载器旁，无需解压。
 
-**离线验证**使用了 VODKA 0.7.0、0.7.1、0.7.3、0.7.5 和 0.7.6 的启动器与核心副本，覆盖安装、升级、重复运行、修复、回滚、卸载和启动参数检查。使用配套依赖及模拟游戏归档，未进游戏实测。后续版本只做过模拟接口测试，实际兼容性取决于启动参数和依赖。
+启动器更新后若蒂法不再生效，退出后再点一次 **一键安装 / 更新**，工具会检查组件并尝试重新连接。要恢复原核心，请在对应的下载器中点 **卸载**。若旧版提示无法核验更新地址，请直接使用上表的新下载器。
 
-## 常见问题
+### VODKA
 
-**进游戏仍是露西亚**　检查设置中的 VODKA 核心路径是否以 `TifaBridge.exe` 结尾。若切回原核心，请退出后运行一键安装 / 更新。确认已允许原生模组，在露西亚出场且过场动画结束后按一次 `Insert`。仍无变化时，可从启动器日志目录查看 `launcher.log`，搜索 `[Tifa V31.7]`、`TIFA READY`、`TIFA STREAM` 和报错行。分享前请遮盖个人路径。
+请允许原生模组。安装器会识别启动器和核心，支持改名及自定义路径。它调整配置中的 `paths.larpExe`，将配套运行时放在原核心旁的 `TifaMod` 文件夹。原核心请保留。已装 V31.3.2、V31.5 或 V31.7 可复用模型。
 
-**旧版更新提示 403**　直接使用本页顶部链接。版本查询接口不可用时，安装器也会尝试读取 GitHub 最新发布清单。
+使用 VODKA 0.7.0、0.7.1、0.7.3、0.7.5、0.7.6 的启动器和核心副本做过离线测试。后续版本按接口和依赖判断，无法确认兼容时停止安装。
 
-**卸载**　退出游戏和启动器，打开安装器点 **卸载**。工具恢复原核心，保留存档、缓存、设置和其他模组。安装时仅调整启动器配置中的 `paths.larpExe`，配套运行时放在原核心旁的 `TifaMod` 文件夹，游戏适配文件放在原游戏目录。请保留原核心和启动器。
+### LarpCity（预览版）
 
-需要 SDL3 3.4.20、D3D12 Agility SDK 1.620.2、.NET Framework 4.8 和支持 x86-64-v3 的处理器。游戏与核心目录需要可写。游戏会正常自动存档，手动存档前可按 `Delete` 恢复原外观。蒂法运行时跳过冲突的 `protagonist-swap` 插件，保留其文件。
+需要完整的 Windows 版 LarpCity，包含 `BUILD.txt`、`game-dir.txt`、`bin/larp.exe` 和 `bin/launch.ps1`。安装时只切换启动脚本中的核心调用，保留 `larp.exe` 和两个 CMD 入口。卸载时恢复原调用。
 
-## 文件与源码
+**启用蒂法时使用配套的 VODKA 0.7.6 运行时。** LarpCity 原核心的专属功能、插件和画质设置可能表现不同。使用 Windows NVIDIA 版 v1.3.1 和 v1.4-rc.1 完整包中的核心和脚本，配合模拟游戏归档，离线验证了安装、Series S/X 启动参数、重连及卸载。尚未进游戏实测。
 
-[含 Source.zip 的 V31.7.1 安装包](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.7.1-pc/GTA6-Tifa-VODKA.zip) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/download/v31.7.1-pc/GTA6-Tifa-VODKA.zip.sha256) · [最新安装包](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa-VODKA.zip) · [更新清单](https://github.com/Elw1ngL0ve/GTA6-Tifa-VODKA/releases/latest/download/GTA6-Tifa.json)
+## 校验与源码
+
+[两个下载器的 SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.1-pc/GTA6-Tifa-SHA256.txt) · [两个下载器的源码和构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.1-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+
+发布附件中未标启动器名称的 `GTA6-Tifa-Setup.exe`、`Fix`、`Uninstall` 和旧更新清单为早期 VODKA 工具保留。首次安装请用上表中的链接。
 
 ## 署名与许可
 
