@@ -11,6 +11,16 @@
 
 **同一个游戏目录只装一个版本。** 换启动器前，请先用原来的下载器卸载蒂法。两个工具都在原目录安装，沿用原启动入口、存档和缓存，不创建游戏副本。
 
+## V31.7.2 · F10 中文菜单修复
+
+已安装旧版的玩家请退出游戏和启动器，用上方对应的新版下载器点 **一键安装 / 更新**，无需先卸载。两个版本的蒂法配套核心都加入了简体中文菜单，涵盖画面、HDR 特效、未验证选项、操作与按键。部分运行时诊断仍可能显示英文。未修改游戏字幕和原有设置值。
+
+- **VODKA** 跟随启动器语言。选择中文后重启游戏即可。自动模式和 LarpCity 优先读取中文游戏语言，否则跟随 Windows 界面语言。
+- **手动指定**　在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`（LarpCity 在 `bin` 下）。写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。重启游戏生效。系统需有可用的中文字形。
+- **着色器预热**　更新核心后首次启动可能重新检查管线，已有缓存仍能复用。无需手动清空缓存。
+
+本次完成了离线字形绘制、语言切换、旧版升级和卸载验证。尚未在游戏内验收。
+
 ## 安装、修复和卸载
 
 1. 先用平时的启动器进一次游戏，确认能读到存档，再退出游戏和启动器。首次试用前建议备份存档。
@@ -35,7 +45,7 @@
 
 ## 校验与源码
 
-[两个下载器的 SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.1-pc/GTA6-Tifa-SHA256.txt) · [两个下载器的源码和构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.1-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[两个下载器的 SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.2-pc/GTA6-Tifa-SHA256.txt) · [两个下载器的源码和构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.7.2-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 发布附件中未标启动器名称的 `GTA6-Tifa-Setup.exe`、`Fix`、`Uninstall` 和旧更新清单为早期 VODKA 工具保留。首次安装请用上表中的链接。
 
