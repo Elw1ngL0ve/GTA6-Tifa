@@ -6,8 +6,8 @@
 
 | 启动方式 | 下载 | 适用版本 |
 | --- | --- | --- |
-| VODKA 图形启动器 | [**VODKA 下载器 V31.8**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 已离线测试 0.7.0、0.7.1、0.7.3、0.7.5、0.7.6 |
-| LarpCity 的 `series-s.cmd` 或 `series-x.cmd` | [**LarpCity V31.8 原生离线安装器**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | Windows NVIDIA 官方完整包 1.3.1、1.4-rc.1 · [发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.0-pc) |
+| VODKA 图形启动器 | [**VODKA 下载器 V31.8.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 沿用 0.7.x 检测，已在 0.7.6 离线验证升级 |
+| LarpCity 的 `series-s.cmd` 或 `series-x.cmd` | [**LarpCity V31.8 原生离线安装器**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | Windows NVIDIA 官方完整包 1.3.1、1.4-rc.1 · [发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.1-pc) |
 
 **同一个游戏目录只装一个版本。** 换启动器前，请先用原来的安装器卸载蒂法。两款工具都在原目录安装，保留原启动入口、存档和缓存，不创建游戏副本。
 
@@ -29,19 +29,17 @@
 
 两个版本均已在隔离目录中验证安装、Series S/X 参数、原生映像加载和导入项。还测试了旧版迁移、失败回滚、1.3.1 升到 1.4-rc.1 后的重新匹配、修复与卸载。大归档使用等长占位文件。角色显示、动作和 F10 交互尚未进游戏验收。
 
-[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.0-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.0-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.0-pc/GTA6-Tifa-Source.zip)
+[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.1-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.1-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.1-pc/GTA6-Tifa-Source.zip)
 
-## VODKA 下载器 V31.8 · MOD V31.7.2
+## VODKA V31.8.1 · 上臂与袖口修复
 
-下载器版本为 31.8.0。VODKA 核心、F10 中文菜单和 MOD 保持 V31.7.2，已安装的玩家无需重装。
-
-请允许原生模组。安装器会识别启动器和核心，支持改名及自定义路径。它调整配置中的 `paths.larpExe`，将配套运行时放在原核心旁的 `TifaMod` 文件夹。原核心请保留。后续版本按接口和依赖判断，无法确认兼容时停止安装。
+本次只调整 VODKA 版蒂法的双侧上臂。三档模型沿用原来的轮廓和服装，收窄肩膀至袖口的骨骼影响范围，减少手臂外鼓与袖口折角。保留角色体脂、肌肉、技能和游戏进度。已做离线覆盖升级验证，实际动作效果待游戏内确认。
 
 首次安装缺少模型时，VODKA 下载器会下载并校验约 98 MiB 的[模型资源包](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)。也可提前把 ZIP 放在下载器旁，无需解压。
 
 F10 菜单跟随启动器语言。选中文后重启游戏即可。也可在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`，写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。部分诊断信息仍可能显示英文。系统需有可用的中文字形。已离线验证字形绘制、语言切换、升级和卸载，尚未在游戏内验收。
 
-[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.0-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.0-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.0-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.8.1-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.1-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.8.1-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 发布附件中未标启动器名称的 `GTA6-Tifa-Setup.exe`、`Fix`、`Uninstall` 和更新清单为早期 VODKA 工具保留。LarpCity 玩家请使用上表的 V31.8。
 
