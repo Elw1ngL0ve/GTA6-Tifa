@@ -6,7 +6,7 @@
 
 | 启动方式 | 下载 | 适用版本 |
 | --- | --- | --- |
-| VODKA 图形启动器 | [**VODKA 下载器 V31.10.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 沿用 0.7.x 检测，配套核心为 0.7.6 |
+| VODKA 图形启动器 | [**VODKA 安装器 V31.10.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | VODKA 0.7.7，保留旧版 0.7.x 检测 |
 | LarpCity 的 `series-s.cmd` 或 `series-x.cmd` | [**LarpCity V31.10.1 原生安装器**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | Windows NVIDIA 官方完整包 1.3.1、1.4-rc.1 · [发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.10.1-pc) |
 
 **同一个游戏目录只装一个版本。** 换启动器前，请先用原来的安装器卸载蒂法。两款工具都在原目录安装，保留原启动入口、存档和缓存，不创建游戏副本。
@@ -19,10 +19,13 @@
 
 启动器更新后若蒂法未生效，退出后再点一次 **一键安装 / 更新**。要恢复原版，请用对应安装器点 **卸载**。更换核心后首次启动可能重新检查或编译部分着色器，无需手动清空缓存。
 
-## V31.10.1 更新内容
+## V31.10.2 更新内容
 
-- LarpCity 支持一键更新安装器和模组。更新成功后，新版会尝试替换本次启动的旧安装器，并清理专用缓存中过期的安装器。失败或取消时保留旧版。断网时仍可使用内置模组。
-- VODKA 和 LarpCity 的安装器版本统一为 V31.10.1。两版内置的模组均为 V31.10.0，本次没有修改角色动作或游戏核心。
+- 蒂法配套核心更新至 VODKA 0.7.7，适配新版显卡上传队列。角色两个部件的动作数据一同提交，保留 F10 中文菜单和原有角色外观。
+- 安装器识别 0.7.7 官方启动器和核心，补充新版水面着色器。已安装 V31.10.0 或 V31.10.1 的玩家可从原安装器点 **一键安装 / 更新**。
+- LarpCity 仍为 V31.10.1，现有用户无需更新。
+
+首次启动时请等待着色器翻译和管线准备完成。本次适配尚未进游戏实测。
 
 ## LarpCity V31.10.1 · 原生预览版
 
@@ -32,15 +35,15 @@
 - 保留原版 `larp.exe` 和两个 CMD。安装器在 `bin/launch.ps1` 中切换启动调用，卸载时恢复。请保留 `game-dir.txt` 和原版运行文件。
 - F10 菜单和语言由 LarpCity 管理。按程序名绑定的驱动或第三方优化配置可能需要单独匹配 `larp-tifa.exe`。运行蒂法时会跳过冲突的 `protagonist-swap`，保留其文件。
 
-## VODKA V31.10.1
+## VODKA V31.10.2
 
 若旧版自动更新提示“路径格式不受支持”，请直接下载并运行上表中的新版 EXE。
 
 首次安装缺少模型时，VODKA 下载器会下载并校验约 98 MiB 的[模型资源包](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.3.1-pc/GTA6-Tifa-VODKA.zip)。也可提前把 ZIP 放在下载器旁，无需解压。
 
-F10 菜单跟随启动器语言。选中文后重启游戏即可。也可在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`，写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。部分诊断信息仍可能显示英文。系统需有可用的中文字形。已离线验证字形绘制、语言切换、升级和卸载，尚未在游戏内验收。
+F10 菜单跟随启动器语言。选中文后重启游戏即可。也可在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`，写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。部分诊断信息仍可能显示英文。系统需有可用的中文字形。
 
-[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.10.1-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.10.1-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.10.1-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[查看发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.10.2-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.10.2-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.10.2-pc/GTA6-Tifa-Source.zip) · [全部发布记录](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 发布附件中未标启动器名称的 `GTA6-Tifa-Setup.exe`、`Fix`、`Uninstall` 和更新清单为早期 VODKA 工具保留。LarpCity 玩家请使用上表的 V31.10.1。
 
