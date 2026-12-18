@@ -1,6 +1,16 @@
-# GTA6 Tifa · 蒂法高清双模式 V31.14.1
+# GTA6 Tifa · 蒂法高清双模式 V31.14.2
 
 在露西亚的故事里使用蒂法，可在经典战斗服和露西亚衣柜之间切换。适用于 Windows x64，游戏版本 1.0.2.1。杰森保持原样。
+
+## VODKA V31.14.2 · 头发修复
+
+[下载 VODKA 安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.2-pc/GTA6-Tifa-VODKA-Setup.exe) · [LarpCity V31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.2-pc/GTA6-Tifa-LarpCity-Setup.exe) · [LMB V31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.2-pc/GTA6-Tifa-LMB-Setup.exe)
+
+针对使用 0.7.1 启动器时反馈的叠发问题，改进原发识别，换装或过场结束后重新检查发型。修正 412 处高清发片分叉，调整中远景发束、发梢和反光。仍使用不透明材质。缺少报告者的截图和日志，尚未在游戏内验证。
+
+退出游戏与启动器，运行 VODKA 安装器并点击「一键安装 / 更新」，需要时选择平常使用的启动器。支持 0.7.1 入口，蒂法内置运行时为 0.7.7。请先备份存档。游戏内按 Delete 恢复露西亚，Insert 启用蒂法。可用同一安装器卸载。每个游戏目录只装一种版本。
+
+**VODKA only.** This update targets overlapping hair reported with the 0.7.1 launcher. It rechecks hairstyles after outfit changes and cutscenes, rebuilds 412 hair card junctions and adjusts highlights and distant hair. The paired runtime remains 0.7.7. Gameplay is unverified. Close the game and launcher, then run Install / Update. LarpCity and LMB remain at 31.14.1.
 
 ## LMB 启动闪退修复
 
@@ -13,7 +23,7 @@ V31.14.1 修复了使用 Larp More Better v0.6.3 Universal 点击「开始游戏
 | 已有启动器 | 下载 | 安装后的入口 |
 | --- | --- | --- |
 | [Larp More Better v0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [**LMB 安装器 V31.14.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
-| VODKA 0.7.7 | [**VODKA 安装器 V31.14.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
+| VODKA 0.7.7 | [**VODKA 安装器 V31.14.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
 | LarpCity Windows NVIDIA 1.3.1 或 1.4-rc.1 | [**LarpCity 安装器 V31.14.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | 原 `series-s.cmd` 或 `series-x.cmd` |
 
 **同一游戏目录只装一版。** 请先备份存档。更换启动器时，先退出游戏和启动器，在原版模组安装器里点「卸载」。
@@ -32,7 +42,7 @@ LMB 版沿用原启动器的画质预设、存档目录和 CPU 选择逻辑，�
 - `Delete` 恢复露西亚，`Insert` 重新启用蒂法。其他主角替换模组可能冲突。某些动作下头发和衣物可能穿插。
 - 打开安装器会自动检查 GitHub。点「一键安装 / 更新」后下载对应版本，核对 SHA-256 并继续安装。三个安装器都内置所需模型，可离线安装。仅启动游戏不会更新。
 - LibertyCity 和 GTA6-Mods.fr 的 1.1.1 包对应三个 V31.14.1 安装器。1.0.0 包内的 VODKA 和 LarpCity 安装器仍可更新原有版本。第一次使用 LMB 请单独选择 LMB 安装器。
-- 本次修复 LMB 启动时闪退。VODKA 和 LarpCity 沿用 V31.13.1 的角色和运行组件，安装器版本同步更新。
+- V31.14.2 仅更新 VODKA。LarpCity 和 LMB 安装器仍为 V31.14.1。
 
 ## English
 
@@ -58,7 +68,7 @@ VODKA 0.7.7 使用配套核心。若旧工具提示路径格式错误，请下�
 
 F10 菜单跟随启动器语言。选中文后重启游戏即可。也可在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`，写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。部分诊断信息仍可能显示英文。系统需有可用的中文字形。
 
-[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.1-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.1-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.1-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.2-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.2-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.2-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 ## 署名与许可
 
