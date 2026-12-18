@@ -1,39 +1,42 @@
-# GTA6 Tifa · 蒂法高清双模式 V31.13.1
+# GTA6 Tifa · 蒂法高清双模式 V31.14.0
 
-蒂法替换露西亚，保留杰森和原有游戏进度。支持 Windows x64 和游戏 1.0.2.1。
+在露西亚的故事里使用蒂法，可在经典战斗服和露西亚衣柜之间切换。适用于 Windows x64，游戏版本 1.0.2.1。杰森保持原样。
 
-## 选择平时使用的启动器
+## 选择一个安装器
 
-| 启动方式 | 下载 | 适用版本 |
+| 已有启动器 | 下载 | 安装后的入口 |
 | --- | --- | --- |
-| VODKA 图形启动器 | [**VODKA 安装器 V31.13.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | VODKA 0.7.7，保留旧版 0.7.x 检测 |
-| LarpCity 的 `series-s.cmd` 或 `series-x.cmd` | [**LarpCity V31.13.1 原生安装器**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | Windows NVIDIA 官方完整包 1.3.1、1.4-rc.1 · [发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.13.1-pc) |
+| [Larp More Better v0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [**LMB 安装器 V31.14.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
+| VODKA 0.7.7 | [**VODKA 安装器 V31.14.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
+| LarpCity Windows NVIDIA 1.3.1 或 1.4-rc.1 | [**LarpCity 安装器 V31.14.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | 原 `series-s.cmd` 或 `series-x.cmd` |
 
-### 从 LibertyCity 或 GTA6-Mods.fr 的 1.0.0 包升级
+**同一游戏目录只装一版。** 请先备份存档。更换启动器时，先退出游戏和启动器，在原版模组安装器里点「卸载」。
 
-1. 退出游戏和启动器，打开原压缩包里与平时启动方式对应的 EXE。VODKA 用 `VODKA/GTA6-Tifa-VODKA-Setup.exe`，LarpCity 用 `LarpCity/GTA6-Tifa-LarpCity-Setup.exe`。
-2. 点一次 **一键安装 / 更新**。网站包中的 VODKA V31.10.2 和 LarpCity V31.10.1 会从 GitHub 获取对应安装器，核对 SHA-256，再由新版继续安装。Windows 可能提示确认运行。若识别出多个目录，请选平时用的启动器。
-3. 更新完成后仍从原来的入口进入游戏。首次进入时可能需要等待着色器准备，保留原来的缓存即可。
+## Larp More Better 安装步骤
 
-V31.13.1 起，打开安装器就会自动查询 GitHub。点击安装按钮才会下载并应用新版。两个安装器均已内置高清资源，离线时可安装内置版本。启动游戏本身不会检查更新。
+1. 准备官方 v0.6.3 Universal Windows x64 完整包，用 `larp-launcher.exe` 选好游戏目录，确认原版可以运行，然后退出游戏和启动器。
+2. 运行 `GTA6-Tifa-LMB-Setup.exe`，点「一键安装 / 更新」。如果提示选择启动器，请选原版 `larp-launcher.exe`。保留 `BUILD.txt`、`game-dir.txt` 和 `bin` 目录。
+3. 从同目录下新增的 **`larp-launcher-tifa.exe`** 进入游戏，保持原生模组开启。等待着色器准备完成，切换到露西亚。使用原版入口仍可启动原版 LMB。
 
-**一个游戏目录只安装一版。** 更换启动方式前先用对应的安装器卸载。本次更新沿用已有启动入口、存档和设置。
+LMB 版沿用原启动器的画质预设、存档目录和 CPU 选择逻辑，配套通用和 Zen 5 两个核心。安装器按发行包识别文件，其他版本或自行替换过核心的安装目录可能无法识别。此版基于 LMB 源码单独编译，使用其 Rust Opus 解码路径。**LMB 适配尚未在游戏内实测。**
 
-## V31.13.1 更新内容
+## 游戏内切换和更新
 
-- 默认使用高清经典战斗服。按 `T` 在经典战斗服与露西亚衣柜间切换，衣柜模式保留蒂法头部和发型。按 `Delete` 恢复露西亚，按 `Insert` 重新启用蒂法。
-- 经典战斗服按抬臂角度、弯肘幅度和手腕位置修正肩臂形态。叉腰待机会根据手掌与腰侧的距离调整手肘。
-- 刘海、侧发和后发分开模拟。更新发束的轮廓和受光方向，减少后发过亮的条纹。发束间以几何开口透光，仍可能有穿模。
+- `T` 在高清经典战斗服与露西亚衣柜间切换。衣柜模式保留蒂法的头部和发型。
+- `Delete` 恢复露西亚，`Insert` 重新启用蒂法。其他主角替换模组可能冲突。某些动作下头发和衣物可能穿插。
+- 打开安装器会自动检查 GitHub。点「一键安装 / 更新」后下载对应版本，核对 SHA-256 并继续安装。三个安装器都内置所需模型，可离线安装。仅启动游戏不会更新。
+- LibertyCity 和 GTA6-Mods.fr 的 1.1.0 包对应三个 V31.14.0 安装器。1.0.0 包内的 VODKA 和 LarpCity 安装器仍可更新原有版本。第一次使用 LMB 请单独选择 LMB 安装器。
+- 本次主要增加 LMB 支持。VODKA 和 LarpCity 沿用 V31.13.1 的角色和运行组件，安装器版本同步更新。
 
-两个网站版安装器均已在隔离目录完成升级测试。V31.13.1 的手臂、发型和衣柜效果尚未进游戏验收。
+## English
 
-### Updating from the website package
+Choose **one** installer in the table above for Windows x64 and game build 1.0.2.1. Back up your save. Close the game and launcher. Click **一键安装 / 更新** (Install / Update) and select your usual launcher if prompted. To change editions, uninstall the previous one first with **卸载** (Uninstall).
 
-Close the game and launcher. Run the VODKA or LarpCity installer from the 1.0.0 archive and click **一键安装 / 更新** (Install / Update). It downloads the matching installer from GitHub, verifies SHA-256 and continues the upgrade. Use only one edition per game folder. If GitHub is unreachable, use the matching installer linked above when you are back online.
+For **Larp More Better v0.6.3 Universal**, first set the game path in the original `larp-launcher.exe`. Run `GTA6-Tifa-LMB-Setup.exe` and select the original launcher. After installation, open **`larp-launcher-tifa.exe`** in the same folder with native mods enabled. The original launcher remains available. This build includes generic and Zen 5 engines and uses the Rust Opus decoder. LMB gameplay has yet to be tested.
 
-Press `T` for Classic or Lucia’s wardrobe, `Delete` to restore Lucia and `Insert` to enable Tifa. The new installers check for releases when opened. Starting the game alone does not trigger updates.
+VODKA and LarpCity users can keep their usual shortcuts. Switch to Lucia and press `T` to toggle Classic and wardrobe mode, `Delete` to restore Lucia or `Insert` to bring Tifa back. Open the installer to check for updates and click **Install / Update** to apply them.
 
-## 启动器兼容性
+## 其他启动器说明
 
 ### LarpCity
 
@@ -49,12 +52,12 @@ VODKA 0.7.7 使用配套核心。若旧工具提示路径格式错误，请下�
 
 F10 菜单跟随启动器语言。选中文后重启游戏即可。也可在 `TifaBridge.exe` 旁新建 `Tifa-F10.txt`，写入 `zh` 强制简体中文，写入 `en` 使用英文，删除文件恢复自动选择。部分诊断信息仍可能显示英文。系统需有可用的中文字形。
 
-[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.13.1-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.13.1-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.13.1-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.0-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.0-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.0-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 ## 署名与许可
 
 经典战斗服模型基于 A$AP BERG 的 [FFVII REMAKE Tifa Rig v1](https://asapberg.gumroad.com/l/nddxbs)。Tifa Lockhart 与 FINAL FANTASY VII 相关角色及美术归 SQUARE ENIX 等权利人所有。本项目为非官方同人作品。素材再分发许可尚未确认，请勿据此推定已获授权。
 
-基于 [LarpCity](https://git.larpcity.xyz/larpcity/larp)、[VODKA](https://github.com/skuza-oss/vodka)、[VIper](https://gitlab.com/viper-mods-group/viper) 和 [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/alpha-2.2) 的露西亚服装恢复逻辑。安装器、启动适配器及本地程序改动按 GPL-3.0-or-later 提供。各上游组件保留各自许可，详见各版源码包中的许可说明。程序许可不涵盖模型及美术素材。
+基于 [Larp More Better](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3)、[LarpCity](https://git.larpcity.xyz/larpcity/larp)、[VODKA](https://github.com/skuza-oss/vodka)、[VIper](https://gitlab.com/viper-mods-group/viper) 和 [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/alpha-2.2) 的露西亚服装恢复逻辑。安装器、启动适配器及本地程序改动按 GPL-3.0-or-later 提供。各上游组件保留各自许可，详见各版源码包中的许可说明。程序许可不涵盖模型及美术素材。
 
 **模型及美术素材禁止商用**
