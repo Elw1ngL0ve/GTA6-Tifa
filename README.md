@@ -1,12 +1,21 @@
-# GTA6 Tifa · 蒂法高清双模式 2.0 正式版
+# GTA6 Tifa · 蒂法高清双模式 2.0.2 正式版
 
 在露西亚的故事里使用蒂法，可在经典战斗服和露西亚衣柜之间切换。适用于 Windows x64，游戏版本 1.0.2.1。杰森保持原样。
 
-## VODKA 0.8.1 · 蒂法 2.0
+## VODKA 0.8.1 · 蒂法 2.0.2
 
-[**下载 VODKA 安装器 2.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) · [更新说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc)
+[**下载 VODKA 安装器 2.0.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) · [更新说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0.2-pc)
 
-**从 31.x 升级，请手动下载一次 2.0 安装器。** 旧版按数字比较，可能不会提示升级。退出游戏和启动器，选原目录，点「一键安装 / 更新」，无需先卸载。
+**从 31.x 升级，请手动下载一次 2.0.2 安装器。** 旧版按数字比较，可能不会提示升级。退出游戏和启动器，选原目录，点「一键安装 / 更新」，无需先卸载。
+
+### 2.0.2 更新
+
+第一人称时，镜头靠近头部会隐藏蒂法的头、头发和发圈，保留身体、手臂和手套。镜头拉远后恢复完整模型。
+
+- 调整卧姿和跑步时的肩部、上臂补偿，减轻骑车握把时的额外侧移。
+- 调整远景绘制参数，尝试解决驾驶大型船只拉远镜头时的模型错乱。
+
+已完成离线模型检查和模拟姿势测试，尚未在游戏中确认。近距离第三人称镜头也可能触发头部隐藏，极端动作和远景仍可能出现变形。
 
 ### 2.0 的长发改动
 
@@ -20,7 +29,7 @@
 
 | 已有启动器 | 下载 | 安装后的入口 |
 | --- | --- | --- |
-| VODKA 0.8.1、0.7.7、0.7.1 等 | [**VODKA 安装器 2.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
+| VODKA 0.8.1、0.7.7、0.7.1 等 | [**VODKA 安装器 2.0.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
 | [Larp More Better v0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [**LMB 安装器 V31.14.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
 | LarpCity Windows NVIDIA 1.3.1 或 1.4-rc.1 | [**LarpCity 安装器 V31.14.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | 原 `series-s.cmd` 或 `series-x.cmd` |
 
@@ -57,9 +66,13 @@ LMB 版沿用原启动器的画质预设、存档目录和 CPU 选择逻辑，�
 
 ## English
 
-**[Download Tifa 2.0 for VODKA](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe)** · [Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc)
+**[Download Tifa 2.0.2 for VODKA](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe)** · [Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0.2-pc)
 
-**If you're on 31.x, download the 2.0 installer manually once.** Older installers may miss the update because of the change in version numbering. Run Install / Update in your existing folder.
+When the camera moves close to Tifa’s head, the mod hides her head, hair and hair tie while keeping her body, arms and gloves visible. Pulling back restores the full model. This update also adjusts shoulder and upper-arm deformation during running, reclining and riding, and changes distant rendering for wide boat cameras.
+
+Offline mesh checks and simulated poses only. Close third-person views can also trigger the mask. Extreme poses and distant views may still show distortion.
+
+**If you're on 31.x, download the 2.0.2 installer manually once.** Older installers may miss the update because of the change in version numbering. Run Install / Update in your existing folder.
 
 The game now simulates Tifa’s hair using 134 guides with 70 nodes each. Each section follows its matching guide. This reduces sudden jumps, clipping around the shoulders and overlap with Lucia’s hair. Highlights are softer in direct sunlight. Some poses can still cause clipping.
 
@@ -85,7 +98,7 @@ V31.10.0 及更早的离线安装器需手动下载一次新安装器。网站 1
 
 若旧工具提示路径格式错误，请下载上表中的 VODKA 安装器。`GTA6-Tifa-Setup.exe`、`GTA6-Tifa-Fix.exe` 和 `GTA6-Tifa-Uninstall.exe` 是兼容旧版工具的入口，LarpCity 请使用带 LarpCity 名称的安装器。
 
-[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0.2-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0.2-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0.2-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 ## 署名与许可
 
@@ -94,3 +107,4 @@ V31.10.0 及更早的离线安装器需手动下载一次新安装器。网站 1
 基于 [Larp More Better](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3)、[LarpCity](https://git.larpcity.xyz/larpcity/larp)、[VODKA](https://github.com/skuza-oss/vodka)、[VIper](https://gitlab.com/viper-mods-group/viper) 和 [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod/releases/tag/alpha-2.2) 的露西亚服装恢复逻辑。安装器、启动适配器及本地程序改动按 GPL-3.0-or-later 提供。各上游组件保留各自许可，详见各版源码包中的许可说明。程序许可不涵盖模型及美术素材。
 
 **模型及美术素材禁止商用**
+
