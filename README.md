@@ -1,14 +1,18 @@
-# GTA6 Tifa · 蒂法高清双模式 V31.14.5
+# GTA6 Tifa · 蒂法高清双模式 2.0 正式版
 
 在露西亚的故事里使用蒂法，可在经典战斗服和露西亚衣柜之间切换。适用于 Windows x64，游戏版本 1.0.2.1。杰森保持原样。
 
-## VODKA 0.8.1 · 蒂法 V31.14.5
+## VODKA 0.8.1 · 蒂法 2.0
 
-[**下载 VODKA 安装器 V31.14.5**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) · [更新说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.5-pc)
+[**下载 VODKA 安装器 2.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) · [更新说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc)
 
-**V31.14.4 用户请手动下载新版一次。** 退出游戏和启动器，打开新版安装器，点「一键安装 / 更新」，无需卸载。
+**从 31.x 升级，请手动下载一次 2.0 安装器。** 旧版按数字比较，可能不会提示升级。退出游戏和启动器，选原目录，点「一键安装 / 更新」，无需先卸载。
 
-本版修复了 VODKA 0.8.1 准备着色器时的 Series S / X 参数传递问题，恢复了安装器启动时的 GitHub 更新检查。Windows 可能要求确认运行下载的安装器。已分步验证本地升级、启动参数、下载校验和接续安装，完整在线升级和游戏内表现尚未验证。
+### 2.0 的长发改动
+
+- 游戏按蒂法的长发路径和长度解算 134 束导向发，每束 70 个节点。现有发片跟随对应发束，保留原发型和分束。
+- 减少弯腰、转身和抬手时的突然跳动、肩背穿插，以及露西亚原发重叠。部分姿势仍可能穿插。
+- 柔化阳光下的高光和颗粒感，保留发丝纹理。
 
 **F10 菜单**采用 VODKA 0.8.1 的新版界面，暂未移植旧版中文菜单。
 
@@ -16,7 +20,7 @@
 
 | 已有启动器 | 下载 | 安装后的入口 |
 | --- | --- | --- |
-| VODKA 0.8.1、0.7.7、0.7.1 等 | [**VODKA 安装器 V31.14.5**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
+| VODKA 0.8.1、0.7.7、0.7.1 等 | [**VODKA 安装器 2.0**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe) | 原 VODKA 快捷方式 |
 | [Larp More Better v0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [**LMB 安装器 V31.14.2**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
 | LarpCity Windows NVIDIA 1.3.1 或 1.4-rc.1 | [**LarpCity 安装器 V31.14.1**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-LarpCity-Setup.exe) | 原 `series-s.cmd` 或 `series-x.cmd` |
 
@@ -49,15 +53,17 @@ LMB 版沿用原启动器的画质预设、存档目录和 CPU 选择逻辑，�
 - `T` 在高清经典战斗服与露西亚衣柜间切换。衣柜模式保留蒂法的头部和发型。
 - `Delete` 恢复露西亚，`Insert` 重新启用蒂法。其他主角替换模组可能冲突。某些动作下头发和衣物可能穿插。
 - 打开安装器会自动检查 GitHub。点「一键安装 / 更新」后下载对应版本，核对 SHA-256 并继续安装。三个安装器都内置所需模型，可离线安装。仅启动游戏不会更新。
-- 1.1.3 整合包包含 VODKA 31.14.5、LMB 31.14.2 和 LarpCity 31.14.1。GTA6-Mods.fr 暂时保留 1.1.2，请从本页下载最新安装器。
+- LibertyCity 和 GTA6-Mods.fr 的历史附件可能较旧。请从本页下载相应安装器。
 
 ## English
 
-**[Download Tifa V31.14.5 for VODKA](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe)** · [Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.5-pc)
+**[Download Tifa 2.0 for VODKA](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/latest/download/GTA6-Tifa-VODKA-Setup.exe)** · [Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc)
 
-**If you use 31.14.4, download 31.14.5 manually once.** This release fixes console selection during shader preparation and restores installer update checks. Windows may ask for confirmation before the downloaded installer starts. The upgrade was tested in separate stages.
+**If you're on 31.x, download the 2.0 installer manually once.** Older installers may miss the update because of the change in version numbering. Run Install / Update in your existing folder.
 
-This edition bundles VODKA 0.8.1 and still supports older launchers including 0.7.1 and 0.7.7. The installer replaces only shaders it recognizes as belonging to Tifa. The new F10 menu does not yet include the previous Chinese translation. This build has not been tested in game. The LMB installer remains at V31.14.2 and LarpCity at V31.14.1.
+The game now simulates Tifa’s hair using 134 guides with 70 nodes each. Each section follows its matching guide. This reduces sudden jumps, clipping around the shoulders and overlap with Lucia’s hair. Highlights are softer in direct sunlight. Some poses can still cause clipping.
+
+This edition bundles VODKA 0.8.1 and still supports older launchers including 0.7.1 and 0.7.7. The installer replaces only shaders it recognizes as belonging to Tifa. The new F10 menu does not yet include the previous Chinese translation. The LMB installer remains at V31.14.2 and LarpCity at V31.14.1.
 
 Choose **one** installer in the table above for Windows x64 and game build 1.0.2.1. Back up your save. Close the game and launcher. Click **一键安装 / 更新** (Install / Update) and select your usual launcher if prompted. To change editions, uninstall the previous one first with **卸载** (Uninstall).
 
@@ -79,7 +85,7 @@ V31.10.0 及更早的离线安装器需手动下载一次新安装器。网站 1
 
 若旧工具提示路径格式错误，请下载上表中的 VODKA 安装器。`GTA6-Tifa-Setup.exe`、`GTA6-Tifa-Fix.exe` 和 `GTA6-Tifa-Uninstall.exe` 是兼容旧版工具的入口，LarpCity 请使用带 LarpCity 名称的安装器。
 
-[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.5-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.5-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v31.14.5-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[发布说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.0-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0-pc/GTA6-Tifa-SHA256.txt) · [源码与构建说明](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.0-pc/GTA6-Tifa-Source.zip) · [历史版本](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 ## 署名与许可
 
