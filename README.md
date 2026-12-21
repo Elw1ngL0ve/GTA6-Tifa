@@ -1,18 +1,14 @@
-# GTA6 Tifa 2.1.5 · 头发物理与换装 / Hair Physics and Outfits
+# GTA6 Tifa 2.1.6 · 同伴远景修复 / Companion LOD Fix
 
-[**下载 VODKA 安装器 · Download Tifa 2.1.5**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-VODKA-Setup.exe)　·　[ZIP](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-VODKA.zip)　·　[SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-SHA256.txt)
+[**下载 VODKA 安装器 · Download Tifa 2.1.6**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-VODKA-Setup.exe)　·　[ZIP](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-VODKA.zip)　·　[SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-SHA256.txt)
 
 Windows x64 · GTA6 1.0.2.1 · VODKA **0.8.1 正式版 / Stable** & **0.9.0-rc.4**
 
-**原生头发物理已修复，切换蒂法后露西亚的马尾和头顶亮圈会一起隐藏。**
+**2.1.6 针对操控杰森时，镜头拉远后蒂法变回露西亚或只剩部分身体的问题。** 现在近、中、远景共用同一套蒂法模型和服装。保留 12 套换装、主控角色的原生头发物理以及五语安装器。
 
-**12 套服装，按 `PageUp` / `PageDown` 随时切换。** 安装器自动识别 Windows 显示语言，支持中文、英语、法语、西班牙语和俄语。
+**2.1.6 addresses Tifa reverting to Lucia or appearing incomplete at a distance while you play as Jason.** The mod now keeps the same Tifa mesh and outfit across near, mid and far views. All 12 outfits, native hair physics for the player character and the five-language installer are included.
 
-**Tifa’s hair now follows the game’s native simulation. Switching to Tifa hides Lucia’s ponytail and the visible ring at its base.**
-
-**Press `PageUp` / `PageDown` to cycle through 12 outfits.** Setup detects your Windows display language and supports 中文, English, Français, Español and Русский.
-
-[中文](#中文) · [English](#english) · [发布说明 / Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.5-pc)
+[中文](#中文) · [English](#english) · [发布说明 / Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.6-pc)
 
 | 按键 / Key | 中文 | English |
 | --- | --- | --- |
@@ -36,15 +32,23 @@ Windows x64 · GTA6 1.0.2.1 · VODKA **0.8.1 正式版 / Stable** & **0.9.0-rc.4
 
 ### 安装与更新
 
-1. 备份存档，退出游戏和启动器。运行 [GTA6-Tifa-VODKA-Setup.exe](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-VODKA-Setup.exe)。
+1. 备份存档，退出游戏和启动器。运行 [GTA6-Tifa-VODKA-Setup.exe](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-VODKA-Setup.exe)。
 2. 点 **一键安装 / 更新**。如需指定路径，请选平时使用的 VODKA 启动器。安装器自动匹配正式版或 RC 版核心，已包含所需模型。
-3. 用原快捷方式进入游戏，切换到露西亚。启用蒂法后，按 `PageDown` 换下一套，按 `PageUp` 返回上一套。首尾循环，杰森保持原样。
+3. 用原快捷方式进入游戏。露西亚作为主控或同伴时均可按 `Insert` 启用蒂法。按 `PageDown` 换下一套，按 `PageUp` 返回上一套。首尾循环，杰森保持原样。
 
-从 **2.0.2 或 2.1.0 至 2.1.4** 升级可直接选原目录。**31.x** 的旧安装器可能识别不到新版本，请手动下载一次新版。打开安装器会检查更新，点击安装按钮才会应用。卸载时再打开同一安装器，选择 **卸载**。
+从 **2.0.2 或 2.1.0 至 2.1.5** 升级可直接选原目录。**31.x** 的旧安装器可能识别不到新版本，请手动下载一次新版。打开安装器会检查更新，点击安装按钮才会应用。卸载时再打开同一安装器，选择 **卸载**。
 
 ### 五语适配
 
 安装器优先使用 Windows 显示语言，未支持的语言回退到英语。游戏中的服装名称和常用模组提示优先跟随启动器的语言设置。游戏本体和 F10 菜单维持原有语言设置。
+
+### 2.1.6 同伴远景修复
+
+- 修正了游戏绘制请求和模型内部细节编号的对应关系，覆盖 HD、MID 和 LOW。露西亚作为同伴时，优先使用三个距离档位都会保留的部件，继续用完整骨骼驱动蒂法。
+- 镜头拉远、拉近时，高清部件的卸载和载入不再被当成换装。同伴切换档位时不再触发原有的 5 秒重载等待。
+- 同伴可以独立显示蒂法，无需等待主控角色的头发物理输入。游戏主动隐藏或卸载角色时，模组会遵循游戏的可见性设置。
+
+**实机反馈**　两个 VODKA 版本均已编译，尚未在游戏中确认同伴远景效果。如果仍出现切回露西亚或身体缺失，请注明 VODKA 版本、服装、距离和移动方向，附上 `viper.log` 中的 `TIFA READY`、`TIFA OWNER`、`TIFA STREAM` 和 `TIFA LOD373` 行。请先删去日志中的个人路径。
 
 ### 2.1.5 改动
 
@@ -61,15 +65,23 @@ Windows x64 · GTA6 1.0.2.1 · VODKA **0.8.1 正式版 / Stable** & **0.9.0-rc.4
 
 ### Install and update
 
-1. Back up your saves and close the game and launcher. Run [GTA6-Tifa-VODKA-Setup.exe](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-VODKA-Setup.exe).
+1. Back up your saves and close the game and launcher. Run [GTA6-Tifa-VODKA-Setup.exe](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-VODKA-Setup.exe).
 2. Click **Install / Update**. If prompted, select your usual VODKA launcher. Setup picks the matching stable or RC core and includes all required models.
-3. Start the game from your usual shortcut and switch to Lucia. With Tifa enabled, use `PageDown` for the next outfit and `PageUp` for the previous one. The list wraps in both directions. Jason is unchanged.
+3. Start the game from your usual shortcut. Press `Insert` to enable Tifa when Lucia is the player character or a companion. Use `PageDown` for the next outfit and `PageUp` for the previous one. The list wraps in both directions. Jason is unchanged.
 
-Upgrading from **2.0.2**? Use the same folder. If you use **31.x**, download the new installer once because the old version check can miss this release. Setup checks for updates when opened and applies them when you click **Install / Update**. To remove the mod, reopen Setup and choose **Uninstall**.
+To upgrade from **2.0.2** or **2.1.0 through 2.1.5**, select your existing folder. If you use **31.x**, download the new installer once because the old version check can miss this release. Setup checks for updates when opened and applies them when you click **Install / Update**. To remove the mod, reopen Setup and choose **Uninstall**.
 
 ### Language support
 
 Setup falls back to English if your Windows display language is unsupported. Outfit names and common mod messages follow the launcher’s language preference when available. The game and its F10 menu keep their own language settings.
+
+### Companion LOD changes in 2.1.6
+
+- Corrected how the mod interprets the game’s draw requests and the model’s internal detail index. When Lucia is your companion, the mod prefers the body components that stay loaded across HD, MID and LOW and keeps the full skeleton for Tifa.
+- Moving closer or farther can load or unload HD components. These changes no longer count as outfit changes or trigger the five-second companion reload delay.
+- Companion rendering can start without waiting for the player character’s hair simulation. The game still controls when a character is hidden or unloaded.
+
+**In-game feedback**　Both VODKA builds compiled. The companion distance transitions still need in-game confirmation. If you see Lucia or missing body parts, please include your VODKA version, outfit, approximate distance and whether you were moving closer or farther away. The `TIFA READY`, `TIFA OWNER`, `TIFA STREAM` and `TIFA LOD373` lines from `viper.log` are helpful. Remove personal paths before sharing.
 
 ### What changed in 2.1.5
 
@@ -86,12 +98,12 @@ If textures still fail, close the game and rerun Setup. When reporting the issue
 
 | 其他启动器 / Other launchers | 独立旧版 / Separate builds | 启动入口 / Start with |
 | --- | --- | --- |
-| [Larp More Better 0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [LMB V31.14.2](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
-| [LarpCity](https://git.larpcity.xyz/larpcity/larp) Windows NVIDIA 1.3.1 / 1.4-rc.1 | [LarpCity V31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-LarpCity-Setup.exe) | `series-s.cmd` / `series-x.cmd` |
+| [Larp More Better 0.6.3 Universal](https://git.gtahub.st/larp-more-better/larp-more-better/releases/tag/v0.6.3) | [LMB V31.14.2](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
+| [LarpCity](https://git.larpcity.xyz/larpcity/larp) Windows NVIDIA 1.3.1 / 1.4-rc.1 | [LarpCity V31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-LarpCity-Setup.exe) | `series-s.cmd` / `series-x.cmd` |
 
-以上两个独立版维持原版本。2.1.5 的 12 套换装和五语适配仅适用于 VODKA。同一游戏目录只安装一版，更换启动器前先用原安装器卸载。
+以上两个独立版维持原版本。2.1.6 的同伴远景修复、12 套换装和五语适配仅适用于 VODKA。同一游戏目录只安装一版，更换启动器前先用原安装器卸载。
 
-These two installers are unchanged. The 12 outfits and five-language support in 2.1.5 are for VODKA only. Use one edition per game folder. Uninstall the current edition before switching launchers.
+These two installers are unchanged. The companion LOD changes, 12 outfits and five-language support in 2.1.6 are for VODKA only. Use one edition per game folder. Uninstall the current edition before switching launchers.
 
 <details>
 <summary>LMB 与 LarpCity 安装说明 / LMB and LarpCity setup</summary>
@@ -108,7 +120,7 @@ These two installers are unchanged. The 12 outfits and five-language support in 
 
 ## 文件 / Files
 
-[源代码及构建说明 / Source and build guide](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-Source.zip) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.5-pc/GTA6-Tifa-SHA256.txt) · [历史版本 / All releases](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
+[源代码及构建说明 / Source and build guide](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-Source.zip) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-SHA256.txt) · [历史版本 / All releases](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases)
 
 `GTA6-Tifa-Setup.exe`、`GTA6-Tifa-Fix.exe` 和 `GTA6-Tifa-Uninstall.exe` 均为同一个 VODKA 安装器的兼容入口，下载一个即可。
 
