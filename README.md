@@ -1,17 +1,17 @@
-# GTA6 Tifa 2.1.8 · VODKA 0.9.0 正式版 / Stable
+# GTA6 Tifa 2.1.9 · VODKA 0.8.1 / 0.9.0
 
 Windows x64 · GTA6 1.0.2.1 · 12 套服装 / 12 outfits
 
 | 启动器 / Launcher | 下载 / Download | 游戏入口 / Launch with |
 | --- | --- | --- |
-| [VODKA 0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0) · 0.8.1 · 0.9.0-rc.4 | [**VODKA 安装器 / Setup 2.1.8**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-VODKA-Setup.exe) · [ZIP](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-VODKA.zip) | 原快捷方式 / Your usual shortcut |
-| [Larp More Better 0.8.1](https://github.com/larp-more-better/larp-more-better/releases/tag/v0.8.1) | [**LMB 安装器 / Setup 2.1.7**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
+| [VODKA 0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0) · 0.8.1 · 0.9.0-rc.4 | [**VODKA 安装器 / Setup 2.1.9**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA-Setup.exe) · [ZIP](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA.zip) | 原快捷方式 / Your usual shortcut |
+| [Larp More Better 0.8.1](https://github.com/larp-more-better/larp-more-better/releases/tag/v0.8.1) | [**LMB 安装器 / Setup 2.1.7**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-LMB-Setup.exe) | `larp-launcher-tifa.exe` |
 
-[中文](#中文) · [English](#english) · [发布说明 / Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.8-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-SHA256.txt) · [程序源码 / Source](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-Source.zip)
+[中文](#中文) · [English](#english) · [发布说明 / Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.9-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-SHA256.txt) · [程序源码 / Source](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-Source.zip)
 
-**2.1.8 适配 [VODKA 0.9.0 正式版](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0)。** 由 RC.4 升级时，先更新 VODKA，再运行蒂法安装器。保留 12 套服装、头发物理和杰森视角下的睫毛修复。LMB 版仍为 2.1.7。
+**蒂法 2.1.9 更新（VODKA 版）** · 修复 0.8.1 上从蒂法 2.1.5 覆盖更新时误报核心版本不符的问题，调整同伴蒂法在中远景的骨骼映射，针对躯干扭曲、手臂和头发拉长的问题。也处理了撞倒或起身时短暂变回露西亚的情况。可直接运行新版安装器，无需先卸载。[查看问题与反馈进展](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/2)
 
-**2.1.8 supports [VODKA 0.9.0 stable](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0).** When moving from RC.4, update VODKA first, then run Tifa Setup. All 12 outfits, hair physics and the companion eyelash fix are included. LMB remains on Tifa 2.1.7.
+**Tifa 2.1.9 for VODKA** · Setup recognizes the original Tifa 2.1.5 engine on VODKA 0.8.1. A new bone mapping addresses twisting and stretching when you move away from Tifa while playing as Jason. The plugin also addresses brief flashes of Lucia during knockdowns and recovery. Run the new installer over your current installation. [Follow the report in Issue #2](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/2)
 
 | 按键 / Key | 中文 | English |
 | --- | --- | --- |
@@ -37,26 +37,30 @@ Windows x64 · GTA6 1.0.2.1 · 12 套服装 / 12 outfits
 
 蒂法专用核心已合入正式版的纹理过滤、反射、管线缓存和鼠标输入改动。安装器会识别官方 0.9.0 启动器和核心。仍使用 0.8.1 时，安装器保留对应的 0.8.1 核心。RC.4 启动器使用新的 0.9.0 核心。
 
-### 杰森视角
+### 撞倒与起身
 
-- 露西亚作为同伴时，启用蒂法会隐藏原生睫毛和眉毛。游戏重新加载配装后，插件会再次处理这两项。
-- 远景和过场的低细节绘制也会处理残留的面部部件。按 `Delete` 恢复露西亚时，插件会还原之前保存的部件。
-- 这次更新已经编译，尚未进游戏实测。如果仍有悬浮，请注明启动器版本、镜头距离、是否处于过场，以及切换角色或换装后是否出现。可附截图和 `viper.log` 中的 `TIFA READY`、`TIFA OWNER`、`TIFA STREAM` 行，分享前请删去个人路径。
+当主控或同伴被撞倒、再起身时，插件会重新检查角色、两处模型部件和可见性。在这些信息仍然匹配时，插件会短暂保留蒂法，等待姿势恢复。碰撞和起身动作照常进行。如果仍然闪回露西亚，请说明当时由谁操控、使用哪个视角，并附上附近的 `TIFA IMPACT382` 日志（如有）。
+
+### 杰森视角下的同伴
+
+- 操控杰森时，按 `Insert` 可将同伴露西亚替换为蒂法。按 `Delete` 恢复露西亚。插件继续处理原生睫毛与眉毛的遮挡。
+- 切换远近景时，游戏会精简骨骼表。2.1.9 将蒂法的上下身分别映射到当前帧和上一帧可用的骨骼上，避免手臂、头发和躯干跟随错误的关节。
+- 覆盖安装和同伴表现仍待实机确认。如果遇到变形，请在 [Issue #2](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/2) 说明启动器版本、服装、距离以及当时在步行还是乘车。请附截图和 `viper.log` 中的 `TIFA READY`、`TIFA SKIN381`、`TIFA LOD373` 行，分享前删去个人路径。
 
 ### VODKA 安装与更新
 
-1. 备份存档并退出游戏和启动器。运行 [VODKA 安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-VODKA-Setup.exe)，选择 **一键安装 / 更新**。如需选路径，指定原来使用的 VODKA 启动器。
-2. 2.0.2 和 2.1.0 至 2.1.7 可在原目录更新。使用 31.x 旧版时请手动下载一次新版安装器。安装器内含全部服装。升级启动器后如恢复了原版入口，再运行一次安装器即可重新连接。
+1. 备份存档并退出游戏和启动器。运行 [VODKA 安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA-Setup.exe)，选择 **一键安装 / 更新**。如需选路径，指定原来使用的 VODKA 启动器。
+2. 2.0.2 和 2.1.0 至 2.1.8 可在原目录更新。使用 31.x 旧版时请手动下载一次新版安装器。安装器内含全部服装。升级启动器后如恢复了原版入口，再运行一次安装器即可重新连接。
 3. 用原快捷方式进入游戏。按 `Insert` 启用蒂法，杰森保持原样。卸载时重新打开同一安装器，选择 **卸载**。
 
-VODKA 安装器支持中文、英语、法语、西班牙语和俄语。游戏本体和 F10 菜单保留原有语言设置。独立英语语音包需另行安装。
+VODKA 安装器支持中文、英语、法语、西班牙语和俄语。游戏本体和 F10 菜单保留原有语言设置。本安装器不含英语语音包。
 
 ### LMB 0.8.1 安装与更新
 
 1. 使用 [官方 LMB 0.8.1 Windows x64 完整包](https://github.com/larp-more-better/larp-more-better/releases/tag/v0.8.1)。从 0.6.3 迁移时，先用[旧版蒂法安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-LMB-Setup.exe)卸载旧模组，再把新版 LMB 解压到新目录。保留存档和个人设置。
-2. 打开官方 `larp-launcher.exe`，选好游戏目录并保存。退出启动器，运行 [LMB 安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-LMB-Setup.exe)，点 **一键安装 / 更新**。如需指定路径，选官方 `larp-launcher.exe`。
+2. 打开官方 `larp-launcher.exe`，选好游戏目录并保存。退出启动器，运行 [LMB 安装器](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-LMB-Setup.exe)，点 **一键安装 / 更新**。如需指定路径，选官方 `larp-launcher.exe`。
 3. 用 `larp-launcher-tifa.exe` 启动。支持通用 x86-64-v3 和 Zen 5 核心。启用原生模组并关闭干净启动模式。官方启动器和核心保留在原处。
-4. 如果和 VODKA 共用游戏目录，先将 VODKA 蒂法更新到 2.1.8，再装 LMB 版。LMB 会复用内容相同的文件，遇到冲突时保留现有文件。如已卸载 VODKA 版，再运行一次 LMB 安装器可补齐缺失的共享文件。
+4. **LMB 2.1.7 和 VODKA 2.1.9 的角色插件不同，不能混装到同一游戏目录。** 如果两个启动器正在共用蒂法 2.1.7 的插件，升级 VODKA 版前请先用 LMB 安装器移除 LMB 版。需要继续共用时，可保留 [VODKA 版 2.1.8](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.8-pc) 和 LMB 版 2.1.7。
 
 ## English
 
@@ -64,34 +68,39 @@ VODKA 安装器支持中文、英语、法语、西班牙语和俄语。游戏�
 
 The Tifa runtime incorporates the stable release’s texture filtering, reflections, pipeline cache and mouse input changes. Setup recognizes the official 0.9.0 launcher and engine. VODKA 0.8.1 keeps its matching engine. The RC.4 launcher uses the new 0.9.0 engine.
 
+### Knockdowns and recovery
+
+When Tifa falls or gets back up, the plugin checks the actor, both mesh parts and their visibility. It keeps Tifa visible through a short pose change while those checks pass. Collision physics and recovery animations are unchanged. If you still see Lucia, please mention who you were playing as and which camera you used. Include nearby `TIFA IMPACT382` lines from the log if available.
+
 ### Playing as Jason
 
-- When Lucia is your companion, enabling Tifa hides Lucia’s original eyelashes and eyebrows. The plugin reapplies this when the game reloads the outfit.
-- Distant views and low-detail scene draws now handle leftover facial parts. Pressing `Delete` restores the saved parts when switching back to Lucia.
-- These builds have been compiled but have not been tested in game. If floating lashes persist, include your launcher version, camera distance and whether it happened during a cutscene, character switch or outfit change. Screenshots and the `TIFA READY`, `TIFA OWNER` and `TIFA STREAM` lines from `viper.log` are useful. Remove personal paths before sharing.
+- Press `Insert` to replace Lucia with Tifa while she is your companion. Press `Delete` to restore Lucia. The plugin continues to hide Lucia’s original lashes and eyebrows while Tifa is active.
+- The game uses fewer bones at a distance. Version 2.1.9 maps Tifa’s upper and lower body to the bones available in the current and previous frames to keep her arms, hair and torso aligned.
+- In-place installation and in-game results still need confirmation. If you see distortion, please post in [Issue #2](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/2) with your launcher version, outfit, approximate distance and whether you were on foot or in a vehicle. A screenshot and the `TIFA READY`, `TIFA SKIN381` and `TIFA LOD373` lines from `viper.log` help. Remove personal paths before sharing.
 
 ### VODKA
 
-1. Back up your saves and close the game and launcher. Run [VODKA Setup](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-VODKA-Setup.exe) and choose **Install / Update**. Select your usual VODKA launcher if prompted.
-2. Upgrade in place from 2.0.2 or 2.1.0 through 2.1.7. For 31.x, download the current installer manually. Setup includes all outfits. If a VODKA update restores the original engine selection, rerun Tifa Setup to reconnect the mod.
+1. Back up your saves and close the game and launcher. Run [VODKA Setup](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA-Setup.exe) and choose **Install / Update**. Select your usual VODKA launcher if prompted.
+2. Upgrade in place from 2.0.2 or 2.1.0 through 2.1.8. For 31.x, download the current installer manually. Setup includes all outfits. If a VODKA update restores the original engine selection, rerun Tifa Setup to reconnect the mod.
 3. Use your usual shortcut and press `Insert` to enable Tifa. Jason stays unchanged. To remove the mod, reopen Setup and choose **Uninstall**.
 
-VODKA Setup supports Chinese, English, French, Spanish and Russian. The game and F10 menu keep their own language settings. The optional English voice pack is distributed separately.
+VODKA Setup supports Chinese, English, French, Spanish and Russian. The game and F10 menu keep their own language settings. The installer does not include English voice files.
 
 ### Larp More Better 0.8.1
 
 1. Get the full [official LMB 0.8.1 Windows x64 release](https://github.com/larp-more-better/larp-more-better/releases/tag/v0.8.1). When moving from 0.6.3, remove the old mod with its [previous installer](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.6-pc/GTA6-Tifa-LMB-Setup.exe) and extract LMB 0.8.1 into a fresh folder. Keep your saves and settings.
-2. Run the official `larp-launcher.exe`, select your game directory, save and close it. Open [LMB Setup](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-LMB-Setup.exe) and click **一键安装 / 更新** (Install / Update). Select the official `larp-launcher.exe` if prompted.
+2. Run the official `larp-launcher.exe`, select your game directory, save and close it. Open [LMB Setup](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-LMB-Setup.exe) and click **一键安装 / 更新** (Install / Update). Select the official `larp-launcher.exe` if prompted.
 3. Start with `larp-launcher-tifa.exe`. Keep native mods enabled and Clean Launch off. Both x86-64-v3 and Zen 5 are supported. The original launcher and engines stay in place.
-4. If you share the game folder with VODKA, update Tifa for VODKA to 2.1.8 first. LMB reuses identical files and leaves conflicting files in place. If removing the VODKA mod deletes shared files, rerun LMB Setup to restore them.
+4. **LMB 2.1.7 and VODKA 2.1.9 use different character plugins and cannot share one game folder.** If both launchers currently share the 2.1.7 plugin, remove the LMB edition with its installer before upgrading the VODKA edition. To keep sharing the same files, stay on [Tifa 2.1.8 for VODKA](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.8-pc) and Tifa 2.1.7 for LMB.
 
 ## 旧版与兼容下载 / Legacy downloads
 
-[LarpCity 31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.8-pc/GTA6-Tifa-LarpCity-Setup.exe) 维持旧版，适配 Windows NVIDIA 1.3.1 / 1.4-rc.1。使用 `series-s.cmd` 或 `series-x.cmd`。此版不含 2.1.7 和 2.1.8 的改动。  
-LarpCity remains on its previous build for Windows NVIDIA 1.3.1 / 1.4-rc.1. Launch via `series-s.cmd` or `series-x.cmd`. It does not include the 2.1.7 or 2.1.8 changes.
+[LarpCity 31.14.1](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-LarpCity-Setup.exe) 维持旧版，适配 Windows NVIDIA 1.3.1 / 1.4-rc.1。使用 `series-s.cmd` 或 `series-x.cmd`。此版不含本次 VODKA 的改动。  
+LarpCity remains on its previous build for Windows NVIDIA 1.3.1 / 1.4-rc.1. Launch via `series-s.cmd` or `series-x.cmd`. The 2.1.9 changes apply only to VODKA.
 
-`GTA6-Tifa-Setup.exe`、`GTA6-Tifa-Fix.exe` 和 `GTA6-Tifa-Uninstall.exe` 是 VODKA 安装器的兼容文件名，下载一个即可。  
-These three compatibility names point to the same VODKA installer. Download only one.
+安装或更新请下载 [**GTA6-Tifa-VODKA-Setup.exe**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA-Setup.exe)。`GTA6-Tifa-Setup.exe` 和 `GTA6-Tifa-Fix.exe` 兼容旧的更新入口。**仅在要卸载时运行 `GTA6-Tifa-Uninstall.exe`**，它会自动进入卸载流程。
+
+For installation or updates, get [**GTA6-Tifa-VODKA-Setup.exe**](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.9-pc/GTA6-Tifa-VODKA-Setup.exe). The Setup and Fix aliases support older updaters. **Run `GTA6-Tifa-Uninstall.exe` only to remove the mod.** It starts the uninstall process automatically.
 
 ## 署名与许可 / Credits and licensing
 
