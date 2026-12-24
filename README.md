@@ -9,11 +9,11 @@ Windows x64 · GTA6 1.0.2.1 · 12 套服装 / 12 outfits
 
 [中文](#中文) · [English](#english) · [发布说明 / Release notes](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.15-pc) · [SHA-256](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.15-pc/GTA6-Tifa-SHA256.txt) · [程序源码 / Source](https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/download/v2.1.15-pc/GTA6-Tifa-Source.zip)
 
-**蒂法 2.1.15 更新（VODKA 版）** · 针对 [#3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) 调整头颈前伸和站立时的手臂姿势。扶腰时按当前服装的腰侧轮廓调整手掌和手肘，保留蒂法原有身材。手臂修正限于空手、非乘车的低速姿势。可从 2.1.14 原位更新，沿用 1.0.2 语音。游戏内效果待确认，反馈时请附上同一动作的侧面截图与 viper.log 中的 TIFA POSTURE387 记录。
+**蒂法 2.1.15 更新（VODKA 版）** · 针对 [#3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) 调整头颈前伸和站立时的手臂姿势。扶腰时按当前服装的腰侧轮廓调整手掌和手肘，保留蒂法原有身材。手臂修正限于空手、非乘车的低速姿势。可从 2.1.14 原位更新，沿用 1.0.2 语音。本机已在 VODKA 0.9.2 启动游戏，日志显示 `TIFA READY V2.1.15-HD`，并记录了颈部、双臂、腰侧和双手的采样。实际站姿和扶腰贴合度仍待画面确认。反馈时请附上同一动作的侧面截图和 `viper.log` 中相邻的 `TIFA POSTURE387` 记录。
 
 **英语语音可选。** 先安装角色，再运行[新版语音下载器](https://github.com/Elw1ngL0ve/GTA6-Tifa-Voice/releases/download/v1.0.2/TifaVoiceDownloader.exe)，选择平时启动游戏的 `vodka-launcher.exe`，点“下载并启用英文语音”。下载器 1.0.2.3 可自动更新至 1.0.2.4，更早版本请手动下载。已有 1.0.2 语音可直接复用。请勿运行旧压缩包内的 TifaVoice102.exe。
 
-**Tifa 2.1.15 for VODKA** · Addresses [#3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) with a pose-dependent neck adjustment and more relaxed arms. The hand and elbow follow the dressed waist during hand-on-hip poses. Body proportions are unchanged. Arm adjustments apply at low speed while unarmed and on foot. Upgrade over 2.1.14 and keep existing 1.0.2 audio. In-game results are pending. For feedback, include a side view and TIFA POSTURE387 lines from viper.log.
+**Tifa 2.1.15 for VODKA** · Addresses [#3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) with a pose-dependent neck adjustment and more relaxed arms. The hand and elbow follow the dressed waist during hand-on-hip poses. Body proportions are unchanged. Arm adjustments apply at low speed while unarmed and on foot. Upgrade over 2.1.14 and keep existing 1.0.2 audio. A local launch on VODKA 0.9.2 logged `TIFA READY V2.1.15-HD` and samples for the neck, both arms, waist and palms. Standing posture and palm contact still need visual confirmation. Please include a side view and adjacent `TIFA POSTURE387` lines from `viper.log` in reports.
 
 **Optional English voice.** Install the character first. Run the [updated voice downloader](https://github.com/Elw1ngL0ve/GTA6-Tifa-Voice/releases/download/v1.0.2/TifaVoiceDownloader.exe), select your usual `vodka-launcher.exe` and click **Download and enable**. Downloader 1.0.2.3 can update to 1.0.2.4 automatically. Replace earlier versions manually. Existing 1.0.2 audio is reused. Skip the older TifaVoice102.exe inside the ZIPs.
 
@@ -49,7 +49,7 @@ Windows x64 · GTA6 1.0.2.1 · 12 套服装 / 12 outfits
 
 - 操控杰森时，按 `Insert` 可将同伴露西亚替换为蒂法。按 `Delete` 恢复露西亚。插件继续处理原生睫毛与眉毛的遮挡。
 - 切换远近景时，游戏会精简骨骼表。2.1.9 将蒂法的上下身分别映射到当前帧和上一帧可用的骨骼上，避免手臂、头发和躯干跟随错误的关节。
-- 覆盖安装和同伴表现仍待实机确认。如果遇到变形，请在 [Issue #3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) 说明启动器版本、服装、距离以及当时在步行还是乘车。请附截图和 `viper.log` 中的 `TIFA READY`、`TIFA SKIN381`、`TIFA LOD373` 行，分享前删去个人路径。
+- 本机由 2.1.8 升级时先恢复了旧语音定制版的原桥接程序和核心。2.1.14 直接升级及同伴表现仍待确认。如果遇到变形，请在 [Issue #3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) 说明启动器版本、服装、距离以及当时在步行还是乘车。请附截图和 `viper.log` 中的 `TIFA READY`、`TIFA SKIN381`、`TIFA LOD373` 行，分享前删去个人路径。
 
 ### VODKA 安装与更新
 
@@ -80,7 +80,7 @@ When Tifa falls or gets back up, the plugin checks the actor, both mesh parts an
 
 - Press `Insert` to replace Lucia with Tifa while she is your companion. Press `Delete` to restore Lucia. The plugin continues to hide Lucia’s original lashes and eyebrows while Tifa is active.
 - The game uses fewer bones at a distance. Version 2.1.9 maps Tifa’s upper and lower body to the bones available in the current and previous frames to keep her arms, hair and torso aligned.
-- In-place installation and in-game results still need confirmation. If you see distortion, please post in [Issue #3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) with your launcher version, outfit, approximate distance and whether you were on foot or in a vehicle. A screenshot and the `TIFA READY`, `TIFA SKIN381` and `TIFA LOD373` lines from `viper.log` help. Remove personal paths before sharing.
+- Direct upgrades from 2.1.14 and companion rendering still need confirmation. If you see distortion, please post in [Issue #3](https://github.com/Elw1ngL0ve/GTA6-Tifa/issues/3) with your launcher version, outfit, approximate distance and whether you were on foot or in a vehicle. A screenshot and the `TIFA READY`, `TIFA SKIN381` and `TIFA LOD373` lines from `viper.log` help. Remove personal paths before sharing.
 
 ### VODKA
 
